@@ -81,3 +81,7 @@ For more information on the types of expression, visit the [README.md of EvalEx]
 ### Quit*
 
 ``quit` Simply disconnects the bot and shuts it down.
+
+# Hidden(?)
+
+If you PM the bot with a link, it will shorten it. :D
